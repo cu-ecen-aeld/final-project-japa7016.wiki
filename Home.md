@@ -1,5 +1,5 @@
 # Ink‑Cal — Always‑On E‑Ink Desk Scheduler
-*A low‑power desktop appliance that turns any Raspberry Pi into a calendar frame for desk.*
+*A desktop appliance that turns any Raspberry Pi into a calendar frame for desk.*
 
 ---
 
