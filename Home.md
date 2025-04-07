@@ -40,11 +40,11 @@ Raspberry Pi 4 loaned by department
 ## 4 . Open‑Source Projects Used
 
 * **libgpiod** – user‑space GPIO handling  
-https://pypi.org/project/gpiod/
+[libgpiod](https://pypi.org/project/gpiod/)
 * `python‑caldav` *(Python daemon)* – CalDAV client stack  
-https://github.com/python-caldav/caldav
+[CalDAV](https://github.com/python-caldav/caldav)
 * **Pillow** *(Python)* – text rendering
-https://pillow.readthedocs.io/en/stable/
+[Pillow](https://pillow.readthedocs.io/en/stable/)
 
 ---
 
@@ -84,8 +84,8 @@ No code reused from prior semesters.
 ---
 
 ## 10 . Schedule Page
-Project timeline and sprint boards:  
-https://github.com/users/japa7016/projects/1/views/1
+Project timeline and sprint boards:
+[Project Schedule](https://github.com/users/japa7016/projects/1/views/1)
 
 ---
 
