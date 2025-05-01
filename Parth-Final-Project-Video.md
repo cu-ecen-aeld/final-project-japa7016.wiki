@@ -4,7 +4,7 @@
 ---
 
 ## Video Outline  
-:movie_camera: **Recorded demo** – [Watch on Google Drive](<TODO>)
+:movie_camera: **Recorded demo** – [Watch on Google Drive](<https://drive.google.com/drive/folders/10_9sfAatFzRPZiff8QPlCD6M3pKv_kLJ>)
 
 The video walks through:
 
